@@ -20,7 +20,15 @@
 
 ---
 
-## `[03]` proyectos/
+## `[03]` panel.dashboard
+
+<div align="center">
+<img src="assets/panel.png?v=1" alt="Panel personal: contribuciones, días activos, calendario de actividad, herramientas y proyectos" width="100%"/>
+</div>
+
+---
+
+## `[04]` proyectos/
 
 <div align="center">
 
@@ -83,7 +91,7 @@ Solución de facturación e inventario con NCF, generación de PDFs y métricas 
 
 ---
 
-## `[04]` contacto.enc
+## `[05]` contacto.enc
 
 ```text
 mail:      davidserrano14545@gmail.com
