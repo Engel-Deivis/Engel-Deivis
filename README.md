@@ -1,112 +1,53 @@
-<div align="center">
-<img src="assets/hero.svg?v=2" alt="hello, friend. — Ángel David, Developer & BI en Cecomsa" width="100%"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Ángel David Concepción Serrano — Full Stack & BI Developer · Cecomsa" width="100%">
+</picture>
 
-<div align="center">
+Desarrollo módulos y aplicaciones sobre Odoo (Python, XML y JavaScript), tableros de datos y herramientas de automatización e integración de sistemas en Cecomsa.
 
-![Profile Views](https://komarev.com/ghpvc/?username=Engel-Deivis&color=5ee7ff&style=flat-square&label=Visitas+al+perfil&labelColor=060b12)
-[![GitHub followers](https://img.shields.io/github/followers/Engel-Deivis?style=flat-square&color=5ee7ff&labelColor=060b12&label=Seguidores)](https://github.com/Engel-Deivis)
-![GitHub Stars](https://img.shields.io/github/stars/Engel-Deivis?style=flat-square&color=5ee7ff&labelColor=060b12&label=Stars)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec1-dark.svg">
+  <img src="assets/sec1-light.svg" alt="I. Áreas de trabajo" width="100%">
+</picture>
 
-</div>
+*Desarrollo* — Odoo 17 y 19 · Python · JavaScript · OWL · QWeb / XML · SQL
 
-<div align="center">
-<img src="assets/tools.svg" alt="Herramientas: Odoo, Python, JavaScript, SQL, Django, Node.js, Tailwind, Git, Linux, n8n, Claude y más" width="100%"/>
-</div>
+*Datos y BI* — Power BI · MySQL · MongoDB · Tableros en Odoo
 
-<div align="center">
-<img src="assets/activity.svg?v=2" alt="Actividad de contribuciones en los últimos 12 meses" width="100%"/>
-</div>
+*Web* — HTML5 · CSS3 · Tailwind CSS · Node.js · Django · Figma
 
----
+*Operación* — Git · GitHub · Linux · Dokploy · Vercel · n8n
 
-## `[03]` panel.dashboard
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec2-dark.svg">
+  <img src="assets/sec2-light.svg" alt="II. Proyectos" width="100%">
+</picture>
 
-<div align="center">
-<img src="assets/panel.png?v=1" alt="Panel personal: contribuciones, días activos, calendario de actividad, herramientas y proyectos" width="100%"/>
-</div>
+**[KTC — Cecomsa](https://www.ktc.com.do/)** · *En producción*<br>
+Sitio corporativo de la marca KTC.<br>
+<sub>Odoo 17 · XML · SCSS · Python</sub>
 
----
+**[PulsoRD](https://pulso-rd.vercel.app/)** · *En desarrollo*<br>
+Portal de noticias que reúne fuentes nacionales, con clima y divisas.<br>
+<sub>JavaScript · TailwindCSS · NewsAPI · RSS</sub>
 
-## `[04]` proyectos/
+**[Portal de Clientes](https://cliente-portal-hllg.vercel.app/)** · *En producción*<br>
+Gestión de facturas y soporte para clientes.<br>
+<sub>HTML5 · JavaScript · Node.js · Express</sub>
 
-<div align="center">
+**[FlowBill](https://flow-bill-gamma.vercel.app/)** · *En producción*<br>
+Facturación e inventario con NCF y generación de PDF.<br>
+<sub>Vite · Node.js · Supabase · Prisma</sub>
 
-<table>
-<tr>
-<td width="50%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec3-dark.svg">
+  <img src="assets/sec3-light.svg" alt="III. Contacto" width="100%">
+</picture>
 
-### KTC — Cecomsa
-**En producción**
+*Correo* — [davidserrano14545@gmail.com](mailto:davidserrano14545@gmail.com)
 
-Sitio corporativo oficial de KTC, marca de Cecomsa. Diseño elegante orientado a la experiencia del usuario y tecnología de climatización.
+*Portafolio* — [portafolio-web-angel-david.vercel.app](https://portafolio-web-angel-david.vercel.app/)
 
-**Stack:** Odoo 17 · XML · SCSS · Python
+*LinkedIn* — [Ángel David Concepción Serrano](https://www.linkedin.com/in/%C3%A1ngel-david-concepci%C3%B3n-serrano-a75bab326)
 
-[![Ver sitio](https://img.shields.io/badge/Ver%20sitio%20en%20vivo-5ee7ff?style=for-the-badge&logo=vercel&logoColor=black)](https://www.ktc.com.do/)
-
-</td>
-<td width="50%">
-
-### PulsoRD
-**Frontend · En desarrollo**
-
-Diseño editorial minimalista estilo NYT. Centraliza múltiples fuentes nacionales con widgets de clima y divisas en vivo.
-
-**Stack:** JS ES6+ · TailwindCSS · NewsAPI · RSS
-
-[![Ver sitio](https://img.shields.io/badge/Ver%20sitio%20en%20vivo-5ee7ff?style=for-the-badge&logo=vercel&logoColor=black)](https://pulso-rd.vercel.app/)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Portal de Clientes
-**Sistema Web · En producción**
-
-Gestión centralizada de facturas y soporte. Dashboard interactivo y bot de soporte automatizado.
-
-**Stack:** HTML5 · JS ES6+ · Node.js · Express
-
-[![Ver sitio](https://img.shields.io/badge/Ver%20sitio%20en%20vivo-5ee7ff?style=for-the-badge&logo=vercel&logoColor=black)](https://cliente-portal-hllg.vercel.app/)
-
-</td>
-<td width="50%">
-
-### FlowBill
-**ERP / Facturación · En producción**
-
-Solución de facturación e inventario con NCF, generación de PDFs y métricas clave en tiempo real.
-
-**Stack:** Vite · Node.js · Supabase · Prisma
-
-[![Ver sitio](https://img.shields.io/badge/Ver%20sitio%20en%20vivo-5ee7ff?style=for-the-badge&logo=vercel&logoColor=black)](https://flow-bill-gamma.vercel.app/)
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## `[05]` contacto.enc
-
-```text
-mail:      davidserrano14545@gmail.com
-web:       https://portafolio-web-angel-david.vercel.app/
-linkedin:  https://www.linkedin.com/in/%C3%A1ngel-david-concepci%C3%B3n-serrano-a75bab326
-estado:    Developer & BI · Cecomsa
-ubicacion: Santiago de los Caballeros, RD
-```
-
-<div align="center">
-
-[![Portafolio](https://img.shields.io/badge/Ver%20Portafolio%20Completo-5ee7ff?style=for-the-badge&logo=vercel&logoColor=black)](https://portafolio-web-angel-david.vercel.app/)
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060b12,100:5ee7ff&height=100&section=footer" width="100%"/>
-</div>
+<sub>CECOMSA · SANTIAGO DE LOS CABALLEROS</sub>
