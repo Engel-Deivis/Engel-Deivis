@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/hero.svg" alt="hello, friend. — Ángel David, Developer & BI en Cecomsa" width="100%"/>
+<img src="assets/hero.svg?v=2" alt="hello, friend. — Ángel David, Developer & BI en Cecomsa" width="100%"/>
 </div>
 
 <div align="center">
@@ -15,7 +15,7 @@
 </div>
 
 <div align="center">
-<img src="assets/activity.svg" alt="Actividad de contribuciones en los últimos 12 meses" width="100%"/>
+<img src="assets/activity.svg?v=2" alt="Actividad de contribuciones en los últimos 12 meses" width="100%"/>
 </div>
 
 ---
